@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HW4/HW4.csproj" />
+  <Project Path="RecipeApp.Shared/RecipeApp.Shared.csproj" />
+</Solution>
